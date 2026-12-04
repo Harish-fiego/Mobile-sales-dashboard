@@ -10,6 +10,7 @@ The objective of this project is to transform raw sales data into meaningful bus
 ## 📷 Dashboard Preview
 
 ![Mobile Sales Dashboard](Screenshot%202026-07-23%20111712.png)
+"C:\Users\Dell\Pictures\Screenshots\Screenshot 2026-12-04 151616.png"
 
 
 ---
